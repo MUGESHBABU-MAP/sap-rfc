@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAP Hypercare Dashboard 2.0</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard-container">
+    <header class="dashboard-header">
+      <div class="header-content">
+        <h1>SAP Hypercare <span>Monitor</span></h1>
+        <div class="header-actions">
+          <div class="status-indicator" id="system-status">
+            <div class="pulse-dot"></div>
+            <span id="status-text">Checking system...</span>
+          </div>
+          <button id="refresh-btn" class="btn-primary">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+          </button>
+        </div>
+      </div>
+      <p class="subtitle">Real-time Enterprise KPI Tracking</p>
+    </header>
+
+    <div class="layout">
+      <!-- Sidebar Tabs -->
+      <nav class="sidebar" id="category-tabs">
+        <!-- Categories injected dynamically -->
+      </nav>
+
+      <!-- Main Content -->
+      <main class="content-area">
+        <div class="category-header">
+          <h2 id="current-category-title">Loading Categories...</h2>
+          <span id="last-updated" class="last-updated-text"></span>
+        </div>
+        
+        <div id="subcategories-container">
+          <!-- KPI Cards injected dynamically grouped by Subcategory -->
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

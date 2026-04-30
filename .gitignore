@@ -1,0 +1,28 @@
+# Environments
+.env
+.env.local
+.env.example
+.env.production
+.env.development
+
+# IDEs
+.vscode
+.idea
+.DS_Store
+
+# Node
+node_modules
+
+# Testing
+coverage
+
+# Build
+dist
+build
+
+# Cache
+.cache
+.next
+
+# Logs
+npm-debug.log

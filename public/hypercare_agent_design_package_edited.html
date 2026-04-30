@@ -1,0 +1,845 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap');
+
+  :root {
+    --brand: #1A3A5C;
+    --brand-light: #E8F0FB;
+    --accent: #0E7C5B;
+    --accent2: #C94F1E;
+    --warn: #B87A00;
+    --purple: #5B3FA6;
+    --gap: 16px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body, .wrap {
+    font-family: 'DM Sans', var(--font-sans), sans-serif;
+    font-size: 14px;
+    color: var(--color-text-primary);
+    line-height: 1.65;
+  }
+
+  body {
+    /* background-color: #f5f5f5; */
+    justify-items: center;
+  }
+
+  .wrap { max-width: 680px; padding: 8px 0 24px; }
+
+  /* ── Hero ─────────────────────────────────────────── */
+  .hero {
+    background: var(--brand);
+    border-radius: var(--border-radius-lg);
+    padding: 28px 28px 24px;
+    color: #fff;
+    margin-bottom: 20px;
+  }
+  .hero-eyebrow {
+    font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+    color: rgba(255,255,255,.55); margin-bottom: 8px;
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', var(--font-serif), serif;
+    font-size: 28px; font-weight: 400; line-height: 1.2;
+    color: #fff; margin-bottom: 6px;
+  }
+  .hero-sub { font-size: 13px; color: rgba(255,255,255,.7); max-width: 480px; }
+  .hero-tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  .hero-tag {
+    font-size: 11px; padding: 3px 10px; border-radius: 20px;
+    background: rgba(255,255,255,.12); color: rgba(255,255,255,.8);
+    border: 0.5px solid rgba(255,255,255,.2);
+  }
+
+  /* ── Nav pills ────────────────────────────────────── */
+  .nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+  .nav-btn {
+    font-size: 12px; padding: 5px 13px; border-radius: 20px; cursor: pointer;
+    border: 0.5px solid var(--color-border-secondary);
+    background: var(--color-background-primary);
+    color: var(--color-text-secondary);
+    transition: all .15s;
+  }
+  .nav-btn:hover { background: var(--color-background-secondary); color: var(--color-text-primary); }
+  .nav-btn.active {
+    background: var(--brand); color: #fff; border-color: var(--brand);
+  }
+
+  /* ── Section cards ────────────────────────────────── */
+  .section {
+    background: var(--color-background-primary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-lg);
+    padding: 22px 24px;
+    margin-bottom: 14px;
+    display: none;
+  }
+  .section.active { display: block; }
+
+  .sec-num {
+    font-size: 11px; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--color-text-tertiary); margin-bottom: 4px;
+  }
+  .sec-title {
+    font-family: 'DM Serif Display', var(--font-serif), serif;
+    font-size: 20px; font-weight: 400;
+    color: var(--color-text-primary); margin-bottom: 14px;
+    padding-bottom: 12px; border-bottom: 0.5px solid var(--color-border-tertiary);
+  }
+
+  /* ── KPI summary strip ────────────────────────────── */
+  .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 10px; margin: 16px 0; }
+  .kpi-card {
+    background: var(--color-background-secondary);
+    border-radius: var(--border-radius-md);
+    padding: 12px 14px;
+    text-align: center;
+  }
+  .kpi-num { font-size: 24px; font-weight: 500; color: var(--color-text-primary); }
+  .kpi-lbl { font-size: 11px; color: var(--color-text-secondary); margin-top: 2px; }
+  .kpi-num.green { color: #0E7C5B; }
+  .kpi-num.blue  { color: #185FA5; }
+  .kpi-num.amber { color: #B87A00; }
+
+  /* ── Persona cards ─────────────────────────────────── */
+  .persona-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0; }
+  .persona-card {
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-md);
+    padding: 16px;
+  }
+  .persona-avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 500; margin-bottom: 10px;
+  }
+  .persona-name { font-size: 14px; font-weight: 500; margin-bottom: 2px; }
+  .persona-role { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 10px; }
+  .uc-list { font-size: 12px; color: var(--color-text-secondary); padding-left: 14px; }
+  .uc-list li { margin-bottom: 3px; }
+
+  /* ── Flow steps ───────────────────────────────────── */
+  .flow { display: flex; flex-direction: column; gap: 0; margin: 14px 0; }
+  .flow-step {
+    display: flex; gap: 14px; align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 0.5px solid var(--color-border-tertiary);
+  }
+  .flow-step:last-child { border-bottom: none; }
+  .flow-icon {
+    width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px; font-weight: 500;
+  }
+  .flow-body h4 { font-size: 13px; font-weight: 500; margin-bottom: 2px; }
+  .flow-body p  { font-size: 12px; color: var(--color-text-secondary); }
+
+  /* ── UI Screens ───────────────────────────────────── */
+  .screen-tabs { display: flex; gap: 6px; margin-bottom: 14px; flex-wrap: wrap; }
+  .stab {
+    font-size: 12px; padding: 5px 13px; border-radius: 20px; cursor: pointer;
+    border: 0.5px solid var(--color-border-secondary);
+    background: var(--color-background-secondary);
+    color: var(--color-text-secondary);
+    transition: all .15s;
+  }
+  .stab.active { background: var(--brand); color: #fff; border-color: var(--brand); }
+  .screen-panel { display: none; }
+  .screen-panel.active { display: block; }
+
+  /* dashboard mockup */
+  .dash-wrap {
+    background: var(--color-background-secondary);
+    border-radius: var(--border-radius-md);
+    padding: 14px;
+  }
+  .dash-header {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-bottom: 12px;
+  }
+  .dash-title { font-size: 13px; font-weight: 500; }
+  .badge { font-size: 10px; padding: 2px 8px; border-radius: 10px; }
+  .badge.ok    { background: #EAF3DE; color: #3B6D11; }
+  .badge.warn  { background: #FAEEDA; color: #854F0B; }
+  .badge.err   { background: #FCEBEB; color: #A32D2D; }
+  .badge.info  { background: #E6F1FB; color: #185FA5; }
+
+  .metric-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+  .metric-tile {
+    background: var(--color-background-primary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-md);
+    padding: 10px 12px;
+  }
+  .tile-label { font-size: 10px; color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+  .tile-val   { font-size: 18px; font-weight: 500; }
+  .tile-sub   { font-size: 10px; color: var(--color-text-secondary); margin-top: 2px; }
+  .tv-green { color: #0E7C5B; } .tv-red { color: #A32D2D; } .tv-amber { color: #B87A00; }
+
+  .alert-list { display: flex; flex-direction: column; gap: 6px; }
+  .alert-item {
+    background: var(--color-background-primary);
+    border: 0.5px solid var(--color-border-tertiary);
+    border-left: 3px solid;
+    border-radius: var(--border-radius-md);
+    padding: 8px 12px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .alert-item.err  { border-left-color: #E24B4A; }
+  .alert-item.warn { border-left-color: #EF9F27; }
+  .alert-item.ok   { border-left-color: #639922; }
+  .alert-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+  .dot-err  { background: #E24B4A; }
+  .dot-warn { background: #EF9F27; }
+  .dot-ok   { background: #639922; }
+  .alert-text { font-size: 12px; color: var(--color-text-primary); flex: 1; }
+  .alert-time { font-size: 10px; color: var(--color-text-tertiary); }
+
+  /* chat mockup */
+  .chat-wrap { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 12px; }
+  .chat-msg { display: flex; gap: 8px; margin-bottom: 10px; }
+  .chat-avatar { width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 500; }
+  .av-agent { background: var(--brand); color: #fff; }
+  .av-user  { background: #E8F0FB; color: var(--brand); }
+  .chat-bubble {
+    max-width: 75%; padding: 8px 12px; border-radius: 12px; font-size: 12px;
+    background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary);
+  }
+  .chat-bubble.agent { border-radius: 4px 12px 12px 12px; }
+  .chat-bubble.user  { background: var(--brand); color: #fff; border-color: var(--brand); border-radius: 12px 4px 12px 12px; margin-left: auto; }
+  .chat-row-user { justify-content: flex-end; }
+  .chat-input-bar {
+    display: flex; gap: 8px; margin-top: 10px; padding-top: 10px;
+    border-top: 0.5px solid var(--color-border-tertiary);
+  }
+  .chat-input-bar input {
+    flex: 1; font-size: 12px; padding: 7px 12px;
+    border-radius: var(--border-radius-md); border: 0.5px solid var(--color-border-secondary);
+    background: var(--color-background-primary); color: var(--color-text-primary);
+  }
+  .chat-send {
+    font-size: 12px; padding: 7px 14px; border-radius: var(--border-radius-md);
+    background: var(--brand); color: #fff; border: none; cursor: pointer;
+  }
+
+  /* ── Architecture / Solution layers ──────────────── */
+  .arch-layer {
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-md);
+    margin-bottom: 8px; overflow: hidden;
+  }
+  .arch-layer-header {
+    display: flex; align-items: center; gap: 10px; padding: 10px 14px;
+    background: var(--color-background-secondary);
+    font-size: 12px; font-weight: 500; cursor: pointer;
+    border-bottom: 0.5px solid var(--color-border-tertiary);
+    user-select: none;
+  }
+  .arch-layer-body { padding: 12px 14px; font-size: 12px; color: var(--color-text-secondary); }
+  .arch-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .arch-chip {
+    font-size: 11px; padding: 3px 10px; border-radius: 20px;
+    border: 0.5px solid var(--color-border-secondary);
+    color: var(--color-text-secondary);
+    background: var(--color-background-primary);
+  }
+  .arch-chip.blue   { background: #E6F1FB; color: #185FA5; border-color: #B5D4F4; }
+  .arch-chip.green  { background: #EAF3DE; color: #3B6D11; border-color: #C0DD97; }
+  .arch-chip.amber  { background: #FAEEDA; color: #854F0B; border-color: #FAC775; }
+  .arch-chip.purple { background: #EEEDFE; color: #534AB7; border-color: #CECBF6; }
+  .arch-chip.coral  { background: #FAECE7; color: #993C1D; border-color: #F5C4B3; }
+
+  /* ── Feedback ─────────────────────────────────────── */
+  .fb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+  .fb-card { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 14px; }
+  .fb-head { font-size: 12px; font-weight: 500; margin-bottom: 6px; color: var(--color-text-primary); }
+  .fb-list { font-size: 12px; color: var(--color-text-secondary); padding-left: 14px; }
+  .fb-list li { margin-bottom: 4px; }
+
+  /* ── Presentation ─────────────────────────────────── */
+  .pres-slide {
+    border: 0.5px solid var(--color-border-tertiary);
+    border-radius: var(--border-radius-md);
+    padding: 16px 18px; margin-bottom: 10px;
+    display: flex; gap: 14px; align-items: flex-start;
+  }
+  .slide-num {
+    width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--brand); color: #fff; font-size: 12px; font-weight: 500;
+  }
+  .slide-body h4 { font-size: 13px; font-weight: 500; margin-bottom: 4px; }
+  .slide-body p  { font-size: 12px; color: var(--color-text-secondary); }
+
+  /* ── Inline callout ───────────────────────────────── */
+  .callout {
+    background: var(--color-background-secondary);
+    border-left: 3px solid var(--brand);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+    padding: 10px 14px; margin: 12px 0;
+    font-size: 12px; color: var(--color-text-secondary);
+  }
+  .callout strong { color: var(--color-text-primary); }
+
+  /* ── Body prose ──────────────────────────────────── */
+  .prose { font-size: 13px; color: var(--color-text-secondary); line-height: 1.7; margin-bottom: 10px; }
+  .prose + .prose { margin-top: -4px; }
+  strong { font-weight: 500; color: var(--color-text-primary); }
+  code { font-family: 'DM Mono', var(--font-mono), monospace; font-size: 11px; background: var(--color-background-secondary); padding: 1px 5px; border-radius: 3px; }
+
+  /* ── Legend dot ──────────────────────────────────── */
+  .ld { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+</style>
+
+<div class="wrap">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-eyebrow">Solution Design Package · v1.0</div>
+    <h1>Hypercare Agent</h1>
+    <div class="hero-sub">AI-powered post-go-live monitoring and resolution agent for SAP S/4HANA run-phase support — covering 87 KPIs across 6 domains.</div>
+    <div class="hero-tags">
+      <span class="hero-tag">87 KPIs monitored</span>
+      <span class="hero-tag">6 SAP domains</span>
+      <span class="hero-tag">AI-powered triage</span>
+      <span class="hero-tag">End-to-end flow</span>
+      <span class="hero-tag">Stakeholder ready</span>
+    </div>
+  </div>
+
+  <!-- Nav -->
+  <div class="nav">
+    <button class="nav-btn active" onclick="showSection(0,this)">1. Overview</button>
+    <button class="nav-btn" onclick="showSection(1,this)">2. Personas</button>
+    <button class="nav-btn" onclick="showSection(2,this)">3. User Flow</button>
+    <button class="nav-btn" onclick="showSection(3,this)">4. UI Mockup</button>
+    <button class="nav-btn" onclick="showSection(4,this)">5. Architecture</button>
+    <button class="nav-btn" onclick="showSection(5,this)">6. Solution Design</button>
+    <button class="nav-btn" onclick="showSection(6,this)">7. Feedback Plan</button>
+    <button class="nav-btn" onclick="showSection(7,this)">8. Presentation</button>
+  </div>
+
+  <!-- ①  Overview -->
+  <div class="section active" id="s0">
+    <div class="sec-num">Section 01</div>
+    <div class="sec-title">Overview — Purpose &amp; Business Value</div>
+
+    <p class="prose">The <strong>Hypercare Agent</strong> is an AI-powered operations assistant that activates immediately after an SAP S/4HANA go-live. During the hypercare window (typically 4–12 weeks), the agent continuously monitors system health, detects anomalies, routes alerts to the right people, and guides users through resolution — reducing mean time to resolution (MTTR) and preventing minor incidents from escalating into business outages.</p>
+
+    <p class="prose">It connects to the existing KPI instrumentation (your 87-metric POC) and adds an intelligent layer on top: natural-language interaction, root-cause correlation, and predictive early-warnings.</p>
+
+    <div class="kpi-strip">
+      <div class="kpi-card"><div class="kpi-num green">87</div><div class="kpi-lbl">KPIs monitored</div></div>
+      <div class="kpi-card"><div class="kpi-num blue">6</div><div class="kpi-lbl">SAP domains</div></div>
+      <div class="kpi-card"><div class="kpi-num amber">4</div><div class="kpi-lbl">Alert severity tiers</div></div>
+      <div class="kpi-card"><div class="kpi-num green">100%</div><div class="kpi-lbl">Coverage (implemented)</div></div>
+    </div>
+
+    <div class="callout"><strong>Key business value:</strong> Reduces MTTR by surfacing correlated alerts with root-cause context. Bridges the gap between technical monitoring data (ST22 dumps, TBTCO failures, EDIDC errors) and business-readable incident summaries for end-users and management.</div>
+
+    <p class="prose"><strong>Goals:</strong> Provide 24/7 automated triage · Give end users a self-service resolution path · Give support agents AI-assisted investigation · Give management a live business-health view · Capture lessons learned for continuous improvement.</p>
+  </div>
+
+  <!-- ②  Personas -->
+  <div class="section" id="s1">
+    <div class="sec-num">Section 02</div>
+    <div class="sec-title">User Personas &amp; Use Cases</div>
+
+    <div class="persona-grid">
+      <div class="persona-card">
+        <div class="persona-avatar" style="background:#E8F0FB;color:#185FA5;">EU</div>
+        <div class="persona-name">Business End User</div>
+        <div class="persona-role">Production planner — day-to-day SAP transactional user post go-live.</div>
+        <ul class="uc-list">
+          <li>Receives alert when their Sales Order is stuck</li>
+          <li>Asks agent "why can't I post this invoice?"</li>
+          <li>Gets step-by-step resolution guidance</li>
+          <li>Escalates to support if self-service fails</li>
+          <li>Submits feedback on resolution quality</li>
+        </ul>
+      </div>
+      <div class="persona-card">
+        <div class="persona-avatar" style="background:#E1F5EE;color:#0F6E56;">SA</div>
+        <div class="persona-name">Support Agent / Basis Consultant</div>
+        <div class="persona-role">L1/L2/L3 support team member managing incident queue and SAP system health during hypercare.</div>
+        <ul class="uc-list">
+          <li>Monitors live dashboard of all 87 KPIs</li>
+          <li>Reviews AI-generated root-cause summaries</li>
+          <li>Drills into ABAP dumps, batch failures, IDoc errors</li>
+          <li>Assigns tickets and tracks SLA compliance</li>
+          <li>Triggers SAP transactions from agent interface</li>
+        </ul>
+      </div>
+      <div class="persona-card">
+        <div class="persona-avatar" style="background:#FAEEDA;color:#854F0B;">PM</div>
+        <div class="persona-name">Project Manager / Hypercare Lead</div>
+        <div class="persona-role">Runs the hypercare command centre — accountable for go-live stability and stakeholder reporting.</div>
+        <ul class="uc-list">
+          <li>Views executive health scorecard</li>
+          <li>Tracks daily incident trends by domain</li>
+          <li>Reviews predicted risk areas before business open</li>
+          <li>Approves escalation to SAP support (OSS)</li>
+          <li>Generates daily/weekly hypercare reports</li>
+        </ul>
+      </div>
+      <div class="persona-card">
+        <div class="persona-avatar" style="background:#EEEDFE;color:#534AB7;">IT</div>
+        <div class="persona-name">IT / Basis Administrator</div>
+        <div class="persona-role">Responsible for SAP infrastructure, performance, and security during the run phase.</div>
+        <ul class="uc-list">
+          <li>Monitors CPU, memory, HANA health KPIs</li>
+          <li>Receives alerts for ABAP dumps and syslog errors</li>
+          <li>Validates RFC connections and gateway status</li>
+          <li>Reviews security alerts (SoD, locked users)</li>
+          <li>Reviews batch window and job failure trends</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ③  Flow -->
+  <div class="section" id="s2">
+    <div class="sec-num">Section 03</div>
+    <div class="sec-title">End-to-End User Interaction Flow</div>
+
+    <div class="flow">
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#E6F1FB;color:#185FA5;">1</div>
+        <div class="flow-body">
+          <h4>Detection — KPI threshold breach</h4>
+          <p>The monitoring engine polls all 87 KPIs (via RFCs, table reads, custom RFCs) at configurable intervals. A threshold rule or AI anomaly detector flags a breach — e.g. <code>failed_jobs</code> count spikes, <code>abap_dumps</code> exceed baseline, or <code>idoc_error</code> rate crosses 5%.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#FAEEDA;color:#854F0B;">2</div>
+        <div class="flow-body">
+          <h4>Correlation &amp; triage — AI engine</h4>
+          <p>The AI engine correlates the breached KPI with related metrics (e.g. an <code>otc_failed_sales</code> spike correlated with <code>auth_failures</code> and <code>idoc_error</code>) to generate a ranked root-cause hypothesis and severity score (P1–P4).</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#FAECE7;color:#993C1D;">3</div>
+        <div class="flow-body">
+          <h4>Notification — right person, right channel</h4>
+          <p>Based on severity and domain (Basis, OTC, Finance, etc.), the agent pushes a business-readable alert to the affected user (Teams/email) and the support agent dashboard. P1 alerts page the on-call Basis team instantly.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#E1F5EE;color:#0F6E56;">4</div>
+        <div class="flow-body">
+          <h4>Self-service interaction — chat assistant</h4>
+          <p>The end user or support agent opens the Hypercare Agent chat. They describe the issue in natural language. The agent queries live SAP data, presents a guided resolution playbook, and walks through corrective actions step by step.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#EEEDFE;color:#534AB7;">5</div>
+        <div class="flow-body">
+          <h4>Escalation — human handoff</h4>
+          <p>If the agent cannot resolve within the defined SLA window or detects a P1 system-down scenario, it auto-escalates: creates a ServiceNow/JIRA ticket, attaches AI-generated context, and pages the L2/L3 support queue.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#E8F0FB;color:#185FA5;">6</div>
+        <div class="flow-body">
+          <h4>Resolution &amp; verification</h4>
+          <p>Once resolved, the agent re-checks the triggering KPI to confirm recovery. It posts a resolution summary to the team channel and updates the incident log with the action taken and time-to-resolve.</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-icon" style="background:#EAF3DE;color:#3B6D11;">7</div>
+        <div class="flow-body">
+          <h4>Feedback &amp; learning loop</h4>
+          <p>The user rates the resolution quality (thumbs/stars). The agent logs the root-cause match accuracy, feeding back into the AI correlation model. Patterns are surfaced weekly for hypercare team review and playbook refinement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ④  UI Mockup -->
+  <div class="section" id="s3">
+    <div class="sec-num">Section 04</div>
+    <div class="sec-title">UI Mock Design</div>
+
+    <div class="screen-tabs">
+      <button class="stab active" onclick="showScreen('sc-dash',this)">Dashboard</button>
+      <button class="stab" onclick="showScreen('sc-alert',this)">Alert Panel</button>
+      <button class="stab" onclick="showScreen('sc-chat',this)">Chat Assistant</button>
+      <button class="stab" onclick="showScreen('sc-tracker',this)">Issue Tracker</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="screen-panel active" id="sc-dash">
+      <div class="dash-wrap">
+        <div class="dash-header">
+          <span class="dash-title">Hypercare Command Centre</span>
+          <span class="badge info">Day 4 post go-live</span>
+        </div>
+        <div class="metric-row">
+          <div class="metric-tile">
+            <div class="tile-label">App Uptime</div>
+            <div class="tile-val tv-green">99.8%</div>
+            <div class="tile-sub">↑ stable · RFC TH_SERVER_LIST</div>
+          </div>
+          <div class="metric-tile">
+            <div class="tile-label">Failed Jobs</div>
+            <div class="tile-val tv-red">14</div>
+            <div class="tile-sub">↑ +9 from yesterday · TBTCO</div>
+          </div>
+          <div class="metric-tile">
+            <div class="tile-label">ABAP Dumps</div>
+            <div class="tile-val tv-amber">7</div>
+            <div class="tile-sub">Last 2h · SNAP table</div>
+          </div>
+        </div>
+        <div class="metric-row">
+          <div class="metric-tile">
+            <div class="tile-label">IDoc Errors</div>
+            <div class="tile-val tv-red">231</div>
+            <div class="tile-sub">STATUS 51/56 · EDIDC</div>
+          </div>
+          <div class="metric-tile">
+            <div class="tile-label">Active Users</div>
+            <div class="tile-val tv-green">842</div>
+            <div class="tile-sub">Peak: 901 · AL08</div>
+          </div>
+          <div class="metric-tile">
+            <div class="tile-label">DB Response</div>
+            <div class="tile-val tv-green">34ms</div>
+            <div class="tile-sub">Healthy · ST03N</div>
+          </div>
+        </div>
+        <div style="font-size:11px;color:var(--color-text-tertiary);margin-top:4px;">
+          6 domains · 87 KPIs · Last refresh: 2 min ago
+          &nbsp;·&nbsp; <span class="ld" style="background:#639922;"></span>72 healthy &nbsp;
+          <span class="ld" style="background:#EF9F27;"></span>11 warning &nbsp;
+          <span class="ld" style="background:#E24B4A;"></span>4 critical
+        </div>
+      </div>
+      <div class="callout" style="margin-top:10px;"><strong>Layout note:</strong> Six-panel domain scorecard (Basis, Batch, Integration, Security, Data, Business Modules) with drill-down. Top bar shows overall system health score + active incident count. Sidebar nav collapses to icon-only on mobile.</div>
+    </div>
+
+    <!-- Alert Panel -->
+    <div class="screen-panel" id="sc-alert">
+      <div class="dash-wrap">
+        <div class="dash-header"><span class="dash-title">Active Alerts</span><span class="badge err">4 Critical</span></div>
+        <div class="alert-list">
+          <div class="alert-item err">
+            <div class="alert-dot dot-err"></div>
+            <div class="alert-text"><strong>[P1]</strong> 231 IDocs stuck in error — STATUS 51 (partner profile missing). OTC domain impacted. <span style="color:#185FA5;cursor:pointer;" onclick="sendPrompt('Explain the IDoc error STATUS 51 and how to fix partner profile issues in SAP')">Ask agent ↗</span></div>
+            <div class="alert-time">2m ago</div>
+          </div>
+          <div class="alert-item err">
+            <div class="alert-dot dot-err"></div>
+            <div class="alert-text"><strong>[P1]</strong> 14 batch jobs failed — TBTCO STATUS=A. Includes payroll pre-run and MRP job. <span style="color:#185FA5;cursor:pointer;" onclick="sendPrompt('Why would TBTCO STATUS A jobs fail after a go-live? What should I check first?')">Ask agent ↗</span></div>
+            <div class="alert-time">8m ago</div>
+          </div>
+          <div class="alert-item warn">
+            <div class="alert-dot dot-warn"></div>
+            <div class="alert-text"><strong>[P2]</strong> 7 ABAP dumps detected in ST22 — SNAP table count elevated. Program: SAPMF02K.</div>
+            <div class="alert-time">15m ago</div>
+          </div>
+          <div class="alert-item warn">
+            <div class="alert-dot dot-warn"></div>
+            <div class="alert-text"><strong>[P2]</strong> Work process utilisation at 88% on app server AS01. TH_WPINFO threshold exceeded.</div>
+            <div class="alert-time">22m ago</div>
+          </div>
+          <div class="alert-item ok">
+            <div class="alert-dot dot-ok"></div>
+            <div class="alert-text"><strong>[Resolved]</strong> GR/IR mismatch (MR11) cleared after manual reconciliation by finance team.</div>
+            <div class="alert-time">1h ago</div>
+          </div>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:10px;"><strong>Layout note:</strong> Filterable by domain, severity, status, and assignee. Each alert card shows KPI source, AI root-cause tag, time-to-SLA countdown, and one-click "Ask agent" to open chat pre-populated with context.</div>
+    </div>
+
+    <!-- Chat -->
+    <div class="screen-panel" id="sc-chat">
+      <div class="chat-wrap">
+        <div class="dash-header"><span class="dash-title">Hypercare Agent</span><span class="badge ok">Online</span></div>
+        <div class="chat-msg">
+          <div class="chat-avatar av-agent">HA</div>
+          <div class="chat-bubble agent">Hello! I've detected 231 IDoc errors in your system (STATUS 51 — partner profile missing). Would you like me to guide you through the fix, or escalate to the integration team?</div>
+        </div>
+        <div class="chat-msg chat-row-user">
+          <div class="chat-bubble user">Guide me through the fix please</div>
+          <div class="chat-avatar av-user">EU</div>
+        </div>
+        <div class="chat-msg">
+          <div class="chat-avatar av-agent">HA</div>
+          <div class="chat-bubble agent"><strong>Step 1 of 3 — Identify the partner:</strong> Go to <code>WE20</code> → check partner profile for the sender logical system. The missing profile is likely for system <code>EXT_VENDOR_01</code>. Do you have WE20 access?</div>
+        </div>
+        <div class="chat-msg chat-row-user">
+          <div class="chat-bubble user">Yes I can see WE20</div>
+          <div class="chat-avatar av-user">EU</div>
+        </div>
+        <div class="chat-msg">
+          <div class="chat-avatar av-agent">HA</div>
+          <div class="chat-bubble agent"><strong>Step 2 of 3 — Create the profile:</strong> Click "Create", set Partner Type = <code>LS</code>, Partner No = <code>EXT_VENDOR_01</code>, add Inbound parameter for message type <code>ORDERS</code>. Save. Then I'll reprocess the stuck IDocs automatically.</div>
+        </div>
+        <div class="chat-input-bar">
+          <input type="text" placeholder="Ask about any KPI or incident..." />
+          <button class="chat-send">Send</button>
+        </div>
+      </div>
+      <div class="callout" style="margin-top:10px;"><strong>Layout note:</strong> Persistent chat panel on the right of every screen. Supports natural-language queries about any of the 87 KPIs. Context-aware — pre-loads the active alert. Includes suggested quick actions below each agent response.</div>
+    </div>
+
+    <!-- Tracker -->
+    <div class="screen-panel" id="sc-tracker">
+      <div class="dash-wrap">
+        <div class="dash-header"><span class="dash-title">Issue Tracker</span><span class="badge warn">3 SLA at risk</span></div>
+        <table style="width:100%;font-size:12px;border-collapse:collapse;">
+          <thead>
+            <tr style="color:var(--color-text-tertiary);font-size:11px;text-transform:uppercase;letter-spacing:.05em;">
+              <th style="text-align:left;padding:6px 8px;border-bottom:0.5px solid var(--color-border-tertiary);">ID</th>
+              <th style="text-align:left;padding:6px 8px;border-bottom:0.5px solid var(--color-border-tertiary);">Issue</th>
+              <th style="text-align:left;padding:6px 8px;border-bottom:0.5px solid var(--color-border-tertiary);">Domain</th>
+              <th style="text-align:left;padding:6px 8px;border-bottom:0.5px solid var(--color-border-tertiary);">Status</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:0.5px solid var(--color-border-tertiary);">SLA</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td style="padding:7px 8px;color:var(--color-text-tertiary);">HC-041</td><td style="padding:7px 8px;">231 IDoc errors STATUS 51</td><td style="padding:7px 8px;"><span class="badge info">Integration</span></td><td style="padding:7px 8px;"><span class="badge err">Open</span></td><td style="padding:7px 8px;text-align:right;color:#A32D2D;">0h 48m</td></tr>
+            <tr style="background:var(--color-background-secondary);"><td style="padding:7px 8px;color:var(--color-text-tertiary);">HC-040</td><td style="padding:7px 8px;">14 Batch job failures TBTCO</td><td style="padding:7px 8px;"><span class="badge warn">Batch</span></td><td style="padding:7px 8px;"><span class="badge warn">In Progress</span></td><td style="padding:7px 8px;text-align:right;color:#B87A00;">2h 10m</td></tr>
+            <tr><td style="padding:7px 8px;color:var(--color-text-tertiary);">HC-039</td><td style="padding:7px 8px;">7 ABAP dumps SAPMF02K</td><td style="padding:7px 8px;"><span class="badge purple">Basis</span></td><td style="padding:7px 8px;"><span class="badge warn">In Progress</span></td><td style="padding:7px 8px;text-align:right;color:#B87A00;">3h 30m</td></tr>
+            <tr style="background:var(--color-background-secondary);"><td style="padding:7px 8px;color:var(--color-text-tertiary);">HC-037</td><td style="padding:7px 8px;">GR/IR mismatch cleared</td><td style="padding:7px 8px;"><span class="badge ok">Data</span></td><td style="padding:7px 8px;"><span class="badge ok">Resolved</span></td><td style="padding:7px 8px;text-align:right;color:#3B6D11;">Done</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="callout" style="margin-top:10px;"><strong>Layout note:</strong> Auto-creates tickets from alert events. Links to ServiceNow/JIRA. AI fills description, root-cause, and recommended action. SLA countdown colour-codes by urgency. Filterable by domain, severity, assignee.</div>
+    </div>
+  </div>
+
+  <!-- ⑤  Architecture -->
+  <div class="section" id="s4">
+    <div class="sec-num">Section 05</div>
+    <div class="sec-title">Architecture Design</div>
+
+    <p class="prose">The Hypercare Agent is a five-layer system. Each layer is independently deployable and communicates via REST/event streams.</p>
+
+    <div class="arch-layer">
+      <div class="arch-layer-header" style="border-left:3px solid #185FA5;">
+        <span style="color:#185FA5;">01</span> Presentation Layer — User Interfaces
+      </div>
+      <div class="arch-layer-body">
+        Web dashboard, mobile companion app, and embedded chat widget. Built in React. Connects to backend via WebSocket for live KPI push.
+        <div class="arch-chips">
+          <span class="arch-chip blue">React Dashboard</span>
+          <span class="arch-chip blue">Chat Assistant UI</span>
+          <span class="arch-chip blue">Alert Panel</span>
+          <span class="arch-chip blue">Issue Tracker</span>
+          <span class="arch-chip blue">Executive Scorecard</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-layer">
+      <div class="arch-layer-header" style="border-left:3px solid #0F6E56;">
+        <span style="color:#0F6E56;">02</span> API Gateway &amp; Orchestration Layer
+      </div>
+      <div class="arch-layer-body">
+        Node.js / FastAPI backend handling auth, routing, WebSocket connections, and orchestrating calls to the AI engine and SAP connectors. Stateless; scales horizontally.
+        <div class="arch-chips">
+          <span class="arch-chip green">REST API (FastAPI)</span>
+          <span class="arch-chip green">WebSocket Server</span>
+          <span class="arch-chip green">Auth (OAuth2/SSO)</span>
+          <span class="arch-chip green">Workflow Orchestrator</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-layer">
+      <div class="arch-layer-header" style="border-left:3px solid #534AB7;">
+        <span style="color:#534AB7;">03</span> AI Engine — Triage, Correlation &amp; NLU
+      </div>
+      <div class="arch-layer-body">
+        Core intelligence layer. LLM-powered (Claude API) for natural-language understanding and resolution guidance. Rules + ML for KPI correlation and anomaly detection. Trained on SAP knowledge base and your 87-metric schema.
+        <div class="arch-chips">
+          <span class="arch-chip purple">LLM (Claude API)</span>
+          <span class="arch-chip purple">Anomaly Detector</span>
+          <span class="arch-chip purple">Root-cause Correlator</span>
+          <span class="arch-chip purple">Playbook Engine</span>
+          <span class="arch-chip purple">Predictive Alerts</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-layer">
+      <div class="arch-layer-header" style="border-left:3px solid #B87A00;">
+        <span style="color:#B87A00;">04</span> SAP Connectivity Layer — KPI Data Collection
+      </div>
+      <div class="arch-layer-body">
+        Polls all 87 KPIs via RFC calls, table reads, and custom RFCs. Your existing POC connectors map directly here. Results normalised into a time-series store.
+        <div class="arch-chips">
+          <span class="arch-chip amber">RFC Caller (TH_WPINFO etc.)</span>
+          <span class="arch-chip amber">Custom RFC Adapter</span>
+          <span class="arch-chip amber">Table Reader (TBTCO, EDIDC…)</span>
+          <span class="arch-chip amber">BAPI Proxy</span>
+          <span class="arch-chip amber">HANA Direct (M_DATABASE)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-layer">
+      <div class="arch-layer-header" style="border-left:3px solid #993C1D;">
+        <span style="color:#993C1D;">05</span> Integration &amp; Persistence Layer
+      </div>
+      <div class="arch-layer-body">
+        Time-series DB for KPI history, relational DB for incidents/tickets, event bus for real-time alert propagation. Outbound integrations to ITSM and notification channels.
+        <div class="arch-chips">
+          <span class="arch-chip coral">InfluxDB / TimescaleDB</span>
+          <span class="arch-chip coral">PostgreSQL (incidents)</span>
+          <span class="arch-chip coral">Kafka / Redis Pub-Sub</span>
+          <span class="arch-chip coral">ServiceNow / JIRA</span>
+          <span class="arch-chip coral">Teams / Email / SMS</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑥  Solution Design -->
+  <div class="section" id="s5">
+    <div class="sec-num">Section 06</div>
+    <div class="sec-title">Solution Design — How the Agent Operates</div>
+
+    <p class="prose"><strong>Data collection cycle (every 5 min):</strong> The SAP Connectivity Layer polls all 87 KPIs. Each metric is written to the time-series store with its value, timestamp, and SAP source reference. Metrics with "Pending Logic" badges in the tracker are shown as <code>null</code> with a visual indicator — no false data is ever displayed.</p>
+
+    <p class="prose"><strong>Threshold &amp; anomaly evaluation:</strong> After each poll, the AI engine evaluates every KPI against three criteria: (1) static threshold rules (e.g. <code>failed_jobs &gt; 5</code>), (2) dynamic baseline deviation (Z-score &gt; 2σ from 7-day rolling average), and (3) correlated multi-KPI pattern matching (e.g. simultaneous spike in <code>abap_dumps</code> + <code>syslog_errors</code> = likely transport issue).</p>
+
+    <p class="prose"><strong>Alert generation &amp; routing:</strong> A confirmed breach generates an Alert object: <code>{ kpi_id, value, threshold, severity, domain, ai_root_cause, recommended_action, affected_personas }</code>. The routing engine maps domain + severity to notification recipients and SLA timers. P1 alerts bypass queues and page immediately.</p>
+
+    <p class="prose"><strong>Agent conversation loop:</strong> When a user opens chat, the agent loads the active alert context + last 30 minutes of related KPI values + applicable SAP playbook. The LLM generates a structured response: situation summary → step-by-step action → verification check. Each step can trigger a live SAP data re-fetch to confirm state.</p>
+
+    <div class="callout"><strong>Decision logic example:</strong> <code>idoc_error</code> count spikes → correlate with <code>api_failed</code> and <code>idoc_backlog</code> → if all three elevated, classify as "Integration Partner Connectivity" → load WE20/BD54 playbook → route to Integration L2 team → set P1 SLA timer (2h).</div>
+
+    <p class="prose"><strong>Resolution verification:</strong> After the user confirms corrective action, the agent polls the triggering KPI for 3 consecutive cycles. If the metric returns to within threshold, the incident is auto-resolved and the SLA timer stops. If not, the agent escalates and creates an OSS SAP ticket draft.</p>
+  </div>
+
+  <!-- ⑦  Feedback -->
+  <div class="section" id="s6">
+    <div class="sec-num">Section 07</div>
+    <div class="sec-title">Feedback &amp; Iteration Plan</div>
+
+    <div class="fb-grid">
+      <div class="fb-card">
+        <div class="fb-head">Collection mechanisms</div>
+        <ul class="fb-list">
+          <li>Post-resolution star rating (1–5) in chat</li>
+          <li>Weekly 5-question survey to support agents</li>
+          <li>Implicit signal: escalation rate (unresolved chats)</li>
+          <li>AI accuracy log: root-cause match vs actual</li>
+          <li>KPI false-positive rate tracking per threshold rule</li>
+          <li>Daily hypercare stand-up retrospective notes</li>
+        </ul>
+      </div>
+      <div class="fb-card">
+        <div class="fb-head">Iteration cadence</div>
+        <ul class="fb-list">
+          <li><strong>Daily:</strong> Threshold tuning from false-positive log</li>
+          <li><strong>Weekly:</strong> Playbook review + new use case additions</li>
+          <li><strong>Bi-weekly:</strong> AI correlation model retrain</li>
+          <li><strong>End of hypercare:</strong> Full retrospective + handoff to steady-state monitoring</li>
+          <li><strong>Continuous:</strong> UI/UX improvements from agent chat logs</li>
+        </ul>
+      </div>
+      <div class="fb-card">
+        <div class="fb-head">Success metrics</div>
+        <ul class="fb-list">
+          <li>MTTR: target &lt;2h for P2, &lt;30m for P1</li>
+          <li>Self-service resolution rate &gt;60%</li>
+          <li>False-positive alert rate &lt;10%</li>
+          <li>User satisfaction score &gt;4.0/5</li>
+          <li>AI root-cause accuracy &gt;75%</li>
+        </ul>
+      </div>
+      <div class="fb-card">
+        <div class="fb-head">Stakeholder incorporation</div>
+        <ul class="fb-list">
+          <li>Weekly design review with hypercare lead</li>
+          <li>Business user shadowing sessions (days 3, 7, 14)</li>
+          <li>Support agent office hours for friction points</li>
+          <li>Exec scorecard review each Monday</li>
+          <li>Change log published to all stakeholders</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑧  Presentation -->
+  <div class="section" id="s7">
+    <div class="sec-num">Section 08</div>
+    <div class="sec-title">Presentation Summary — Team Review Walkthrough</div>
+
+    <p class="prose" style="margin-bottom:16px;">Recommended 30-minute walkthrough structure for stakeholder review. Each slide below maps to one section of this design package.</p>
+
+    <div class="pres-slide">
+      <div class="slide-num">1</div>
+      <div class="slide-body">
+        <h4>Why a Hypercare Agent? (3 min)</h4>
+        <p>Open with the business risk: post-go-live is the most vulnerable window. Show the 87 KPI scope from the POC tracker. State the gap: monitoring data exists but no intelligent triage or user-facing resolution layer yet.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">2</div>
+      <div class="slide-body">
+        <h4>Who uses it? (3 min)</h4>
+        <p>Walk through the four personas. Emphasise that this is not just a Basis tool — business end users and the Project Manager are primary consumers. Show the persona cards side by side.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">3</div>
+      <div class="slide-body">
+        <h4>Live demo — UI walkthrough (8 min)</h4>
+        <p>Navigate the four UI screens (Dashboard → Alert Panel → Chat → Tracker). Narrate the IDoc error scenario end-to-end. Show how the agent guides the user through WE20 fix without needing to call L2 support.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">4</div>
+      <div class="slide-body">
+        <h4>How does it work? (5 min)</h4>
+        <p>Walk the five-layer architecture at a high level. Emphasise: your POC RFC/table connectors are the foundation of Layer 4 — no rework needed. AI engine (Layer 3) is the new addition. Show the data flow with the IDoc example.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">5</div>
+      <div class="slide-body">
+        <h4>Decision logic &amp; AI (4 min)</h4>
+        <p>Explain the three-tier evaluation (static threshold, anomaly detection, multi-KPI correlation). Show the IDoc → API → backlog correlation example. Reassure: the agent never acts autonomously — it recommends, the human confirms.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">6</div>
+      <div class="slide-body">
+        <h4>How we improve it (3 min)</h4>
+        <p>Show the feedback loop: daily threshold tuning, weekly playbook review, bi-weekly AI retrain. State target KPIs: MTTR &lt;2h, self-service &gt;60%, satisfaction &gt;4.0. This is a living system, not a one-shot build.</p>
+      </div>
+    </div>
+    <div class="pres-slide">
+      <div class="slide-num">7</div>
+      <div class="slide-body">
+        <h4>Next steps &amp; sign-off (4 min)</h4>
+        <p>Propose: (1) Stakeholder sign-off on design today. (2) Sprint 1 — connect Layer 4 to existing POC connectors. (3) Sprint 2 — AI engine integration + chat UI. (4) Sprint 3 — ITSM integration + feedback loop. Target: agent live by Day 1 of hypercare.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:4px;"><strong>Talking tip:</strong> Lead with a real incident story from a comparable go-live. Concrete pain (e.g. "231 IDocs stuck for 4 hours before someone noticed") lands better than abstract architecture slides.</div>
+  </div>
+
+</div>
+
+<script>
+function showSection(idx, btn) {
+  document.querySelectorAll('.section').forEach((s,i) => s.classList.toggle('active', i===idx));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function showScreen(id, btn) {
+  document.querySelectorAll('.screen-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.stab').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>

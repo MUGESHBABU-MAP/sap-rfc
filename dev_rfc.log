@@ -1,0 +1,1419 @@
+
+**** Log file opened at 2026-04-03 15:39:15.296595 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 46733
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-03 15:39:15.296616 [8523733184] >> Info entry
+	Did not find config file /Users/mugeshbabu/ktern/apr6/sap-rfc/sapnwrfc.ini.
+
+**** Log file opened at 2026-04-03 17:38:08.696360 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 54599
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-03 17:38:08.695016 [6152253440] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6152253440] ------------------ C-STACK ----------------------
+[Thr 6152253440] ------------------ c-stack end ------------------
+
+2026-04-03 17:38:15.727067 [6169128960] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6169128960] ------------------ C-STACK ----------------------
+[Thr 6169128960] ------------------ c-stack end ------------------
+
+2026-04-03 17:38:16.869092 [6177566720] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6177566720] ------------------ C-STACK ----------------------
+[Thr 6177566720] ------------------ c-stack end ------------------
+
+2026-04-03 17:38:18.251153 [6169128960] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6169128960] ------------------ C-STACK ----------------------
+[Thr 6169128960] ------------------ c-stack end ------------------
+
+2026-04-03 17:39:36.691828 [6177566720] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6177566720] ------------------ C-STACK ----------------------
+[Thr 6177566720] ------------------ c-stack end ------------------
+
+2026-04-03 17:39:47.627324 [6177566720] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6177566720] ------------------ C-STACK ----------------------
+[Thr 6177566720] ------------------ c-stack end ------------------
+
+2026-04-03 17:50:30.513372 [6152253440] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6152253440] ------------------ C-STACK ----------------------
+[Thr 6152253440] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-03 17:52:07.613197 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 55521
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 192.168.29.114
+IPv6 address              : fe80::ce7:5ce7:ea2c:b557
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-03 17:52:07.613025 [6189723648] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6189723648] ------------------ C-STACK ----------------------
+[Thr 6189723648] ------------------ c-stack end ------------------
+
+2026-04-03 17:52:15.036554 [6189723648] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6189723648] ------------------ C-STACK ----------------------
+[Thr 6189723648] ------------------ c-stack end ------------------
+
+2026-04-03 17:52:27.003786 [6181285888] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6181285888] ------------------ C-STACK ----------------------
+[Thr 6181285888] ------------------ c-stack end ------------------
+
+2026-04-03 17:54:08.146061 [6198161408] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6198161408] ------------------ C-STACK ----------------------
+[Thr 6198161408] ------------------ c-stack end ------------------
+
+2026-04-03 17:54:53.670662 [6198161408] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6198161408] ------------------ C-STACK ----------------------
+[Thr 6198161408] ------------------ c-stack end ------------------
+
+2026-04-03 17:56:16.165827 [6172848128] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6172848128] ------------------ C-STACK ----------------------
+[Thr 6172848128] ------------------ c-stack end ------------------
+
+2026-04-03 17:58:35.562413 [6198161408] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6198161408] ------------------ C-STACK ----------------------
+[Thr 6198161408] ------------------ c-stack end ------------------
+
+2026-04-03 17:59:50.020431 [6181285888] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6181285888] ------------------ C-STACK ----------------------
+[Thr 6181285888] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-04 02:38:41.351934 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 83841
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 192.168.29.114
+IPv6 address              : fe80::ce7:5ce7:ea2c:b557
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-04 02:38:41.350830 [6199521280] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199521280] ------------------ C-STACK ----------------------
+[Thr 6199521280] ------------------ c-stack end ------------------
+
+2026-04-04 02:38:51.564001 [6199521280] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199521280] ------------------ C-STACK ----------------------
+[Thr 6199521280] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-04 02:45:14.169931 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 84233
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 192.168.29.114
+IPv6 address              : fe80::ce7:5ce7:ea2c:b557
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-04 02:45:14.169593 [6223523840] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6223523840] ------------------ C-STACK ----------------------
+[Thr 6223523840] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:14.774459 [6223523840] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6223523840] ------------------ C-STACK ----------------------
+[Thr 6223523840] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.125393 [6231961600] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231961600] ------------------ C-STACK ----------------------
+[Thr 6231961600] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.194771 [6215086080] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6215086080] ------------------ C-STACK ----------------------
+[Thr 6215086080] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.263733 [6231961600] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231961600] ------------------ C-STACK ----------------------
+[Thr 6231961600] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.341008 [6223523840] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6223523840] ------------------ C-STACK ----------------------
+[Thr 6223523840] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.407861 [6215086080] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6215086080] ------------------ C-STACK ----------------------
+[Thr 6215086080] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:15.584266 [6231961600] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231961600] ------------------ C-STACK ----------------------
+[Thr 6231961600] ------------------ c-stack end ------------------
+
+2026-04-04 02:45:16.113157 [6231961600] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231961600] ------------------ C-STACK ----------------------
+[Thr 6231961600] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-04 02:50:03.405542 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 84607
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 192.168.29.114
+IPv6 address              : fe80::ce7:5ce7:ea2c:b557
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-04 02:50:03.405030 [6200176640] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200176640] ------------------ C-STACK ----------------------
+[Thr 6200176640] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:03.805074 [6200176640] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200176640] ------------------ C-STACK ----------------------
+[Thr 6200176640] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:03.939384 [6208614400] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208614400] ------------------ C-STACK ----------------------
+[Thr 6208614400] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.143301 [6200176640] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200176640] ------------------ C-STACK ----------------------
+[Thr 6200176640] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.213393 [6208614400] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208614400] ------------------ C-STACK ----------------------
+[Thr 6208614400] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.362638 [6191738880] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191738880] ------------------ C-STACK ----------------------
+[Thr 6191738880] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.431398 [6208614400] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208614400] ------------------ C-STACK ----------------------
+[Thr 6208614400] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.509404 [6200176640] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200176640] ------------------ C-STACK ----------------------
+[Thr 6200176640] ------------------ c-stack end ------------------
+
+2026-04-04 02:50:04.847005 [6208614400] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208614400] ------------------ C-STACK ----------------------
+[Thr 6208614400] ------------------ c-stack end ------------------
+
+2026-04-06 11:07:01.449676 [6200176640] >> Error entry
+	Error in receive: 20, data rec 0, status rec 0, read 0, 
+ERROR       internal error
+TIME        Mon Apr  6 11:07:01 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -1
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        5481
+DETAIL      NiIRead
+SYSTEM CALL recv
+ERRNO       65
+ERRNO TEXT  No route to host
+COUNTER     4
+
+2026-04-06 11:07:01.451698 [6200176640] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200176640] ------------------ C-STACK ----------------------
+[Thr 6200176640] ------------------ c-stack end ------------------
+
+2026-04-06 11:07:01.455761 [6200176640] >> Error entry
+	[Handle: 48537878528	ConvID: 62660127	Target: dxbktlds4cp.KCLOUD.COM	SysID: AK4	SysNr: 00	User: KMAP	Client: 210	Language: E	Codepage: 4103]
+	RfcCommunicationException: Return Value: 18, Code: RFC_CLOSED, Message: 
+ERROR       internal error
+TIME        Mon Apr  6 11:07:01 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -1
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        5481
+DETAIL      NiIRead
+SYSTEM CALL recv
+ERRNO       65
+ERRNO TEXT  No route to host
+COUNTER     4
+
+2026-04-06 11:08:01.465874 [6200176640] >> Error entry
+	[Handle: 48537878528	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 11:08:01 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nibuf.cpp
+LINE        4634
+DETAIL      NiBufIConnect: connection pending after 60000ms
+SYSTEM CALL connect
+ERRNO       36
+ERRNO TEXT  Operation now in progress
+COUNTER     6
+
+2026-04-06 11:09:01.493544 [6208614400] >> Error entry
+	[Handle: 48537878528	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 11:09:01 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nibuf.cpp
+LINE        4634
+DETAIL      NiBufIConnect: connection pending after 60000ms
+SYSTEM CALL connect
+ERRNO       36
+ERRNO TEXT  Operation now in progress
+COUNTER     2
+
+
+**** Log file opened at 2026-04-06 11:10:05.980747 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 50650
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-06 11:10:05.980356 [6228127744] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6228127744] ------------------ C-STACK ----------------------
+[Thr 6228127744] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:06.381290 [6236565504] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6236565504] ------------------ C-STACK ----------------------
+[Thr 6236565504] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:06.635401 [6228127744] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6228127744] ------------------ C-STACK ----------------------
+[Thr 6228127744] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:06.817009 [6236565504] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6236565504] ------------------ C-STACK ----------------------
+[Thr 6236565504] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:07.176512 [6228127744] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6228127744] ------------------ C-STACK ----------------------
+[Thr 6228127744] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:07.225899 [6219689984] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219689984] ------------------ C-STACK ----------------------
+[Thr 6219689984] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:07.351304 [6245003264] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6245003264] ------------------ C-STACK ----------------------
+[Thr 6245003264] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:07.398919 [6228127744] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6228127744] ------------------ C-STACK ----------------------
+[Thr 6228127744] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:08.100425 [6228127744] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6228127744] ------------------ C-STACK ----------------------
+[Thr 6228127744] ------------------ c-stack end ------------------
+
+2026-04-06 11:10:27.777451 [6219689984] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219689984] ------------------ C-STACK ----------------------
+[Thr 6219689984] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-06 11:20:21.980014 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 51175
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-06 11:20:21.979413 [6231158784] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231158784] ------------------ C-STACK ----------------------
+[Thr 6231158784] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:25.469398 [6222721024] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6222721024] ------------------ C-STACK ----------------------
+[Thr 6222721024] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:25.522393 [6231158784] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6231158784] ------------------ C-STACK ----------------------
+[Thr 6231158784] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:25.907683 [6222721024] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6222721024] ------------------ C-STACK ----------------------
+[Thr 6222721024] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:25.980266 [6205845504] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6205845504] ------------------ C-STACK ----------------------
+[Thr 6205845504] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:26.145926 [6222721024] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6222721024] ------------------ C-STACK ----------------------
+[Thr 6222721024] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:26.520806 [6214283264] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6214283264] ------------------ C-STACK ----------------------
+[Thr 6214283264] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:26.581494 [6222721024] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6222721024] ------------------ C-STACK ----------------------
+[Thr 6222721024] ------------------ c-stack end ------------------
+
+2026-04-06 11:20:26.700062 [6214283264] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6214283264] ------------------ C-STACK ----------------------
+[Thr 6214283264] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-06 11:32:19.964715 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 52067
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-06 11:32:19.963869 [6235959296] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6235959296] ------------------ C-STACK ----------------------
+[Thr 6235959296] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:21.008801 [6235959296] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6235959296] ------------------ C-STACK ----------------------
+[Thr 6235959296] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:21.369070 [6210646016] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6210646016] ------------------ C-STACK ----------------------
+[Thr 6210646016] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:21.538992 [6235959296] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6235959296] ------------------ C-STACK ----------------------
+[Thr 6235959296] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:21.715285 [6219083776] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219083776] ------------------ C-STACK ----------------------
+[Thr 6219083776] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:22.068930 [6235959296] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6235959296] ------------------ C-STACK ----------------------
+[Thr 6235959296] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:22.247179 [6219083776] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219083776] ------------------ C-STACK ----------------------
+[Thr 6219083776] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:22.422708 [6227521536] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6227521536] ------------------ C-STACK ----------------------
+[Thr 6227521536] ------------------ c-stack end ------------------
+
+2026-04-06 11:32:22.811594 [6219083776] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219083776] ------------------ C-STACK ----------------------
+[Thr 6219083776] ------------------ c-stack end ------------------
+
+2026-04-06 12:33:36.386484 [6210646016] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6210646016] ------------------ C-STACK ----------------------
+[Thr 6210646016] ------------------ c-stack end ------------------
+
+2026-04-06 12:33:36.541034 [6227521536] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6227521536] ------------------ C-STACK ----------------------
+[Thr 6227521536] ------------------ c-stack end ------------------
+
+2026-04-06 12:33:37.054067 [6219083776] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6219083776] ------------------ C-STACK ----------------------
+[Thr 6219083776] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-06 12:37:25.511444 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 56371
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 172.25.10.71
+IPv6 address              : fe80::85b:216b:b8:8d67
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-06 12:37:25.511262 [6196850688] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6196850688] ------------------ C-STACK ----------------------
+[Thr 6196850688] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:25.575524 [6205288448] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6205288448] ------------------ C-STACK ----------------------
+[Thr 6205288448] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:25.840980 [6213726208] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6213726208] ------------------ C-STACK ----------------------
+[Thr 6213726208] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:34.074198 [6196850688] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6196850688] ------------------ C-STACK ----------------------
+[Thr 6196850688] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:34.814183 [6196850688] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6196850688] ------------------ C-STACK ----------------------
+[Thr 6196850688] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:34.929282 [6188412928] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6188412928] ------------------ C-STACK ----------------------
+[Thr 6188412928] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.061354 [6205288448] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6205288448] ------------------ C-STACK ----------------------
+[Thr 6205288448] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.119612 [6188412928] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6188412928] ------------------ C-STACK ----------------------
+[Thr 6188412928] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.536111 [6213726208] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6213726208] ------------------ C-STACK ----------------------
+[Thr 6213726208] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.590080 [6196850688] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6196850688] ------------------ C-STACK ----------------------
+[Thr 6196850688] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.705576 [6188412928] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6188412928] ------------------ C-STACK ----------------------
+[Thr 6188412928] ------------------ c-stack end ------------------
+
+2026-04-06 12:37:35.765789 [6213726208] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6213726208] ------------------ C-STACK ----------------------
+[Thr 6213726208] ------------------ c-stack end ------------------
+
+2026-04-06 12:41:11.982404 [6188412928] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6188412928] ------------------ C-STACK ----------------------
+[Thr 6188412928] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-06 12:50:44.243133 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 66279
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 172.25.10.71
+IPv6 address              : fe80::85b:216b:b8:8d67
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-06 12:50:44.242826 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:47.364365 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:47.598206 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.007812 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.060311 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.114390 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.236480 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.299529 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:48.576162 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:55.685946 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:56.026015 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:50:56.188996 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:53:40.537293 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:54:38.509802 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:02.566133 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.373464 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.430395 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.496605 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.564344 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.627439 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.783967 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:05.883618 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 12:56:06.014846 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 13:00:30.056504 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:57.580512 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:57.925696 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:57.981378 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:58.574861 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:58.632268 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:58.810303 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:58.871169 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:58.930308 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 13:01:59.059783 [6208221184] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6208221184] ------------------ C-STACK ----------------------
+[Thr 6208221184] ------------------ c-stack end ------------------
+
+2026-04-06 13:02:16.726138 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 13:02:16.894503 [6199783424] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6199783424] ------------------ C-STACK ----------------------
+[Thr 6199783424] ------------------ c-stack end ------------------
+
+2026-04-06 13:02:16.974170 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 13:03:10.507849 [6191345664] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191345664] ------------------ C-STACK ----------------------
+[Thr 6191345664] ------------------ c-stack end ------------------
+
+2026-04-06 14:33:32.808800 [6182907904] >> Error entry
+	Error in receive: 20, data rec 0, status rec 0, read 0, 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       internal error
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -1
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        5481
+DETAIL      NiIRead
+SYSTEM CALL recv
+ERRNO       65
+ERRNO TEXT  No route to host
+COUNTER     5
+
+2026-04-06 14:33:32.810680 [6182907904] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6182907904] ------------------ C-STACK ----------------------
+[Thr 6182907904] ------------------ c-stack end ------------------
+
+2026-04-06 14:33:32.817711 [6182907904] >> Error entry
+	[Handle: 33068441600	ConvID: 71281055	Target: dxbktlds4cp.KCLOUD.COM	SysID: AK4	SysNr: 00	User: KMAP	Client: 210	Language: E	Codepage: 4103]
+	RfcCommunicationException: Return Value: 18, Code: RFC_CLOSED, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       internal error
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -1
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        5481
+DETAIL      NiIRead
+SYSTEM CALL recv
+ERRNO       65
+ERRNO TEXT  No route to host
+COUNTER     5
+
+2026-04-06 14:33:32.824191 [6182907904] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     7
+
+2026-04-06 14:33:32.848520 [6208221184] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     2
+
+2026-04-06 14:33:32.848706 [6208221184] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     4
+
+2026-04-06 14:33:32.849256 [6199783424] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     2
+
+2026-04-06 14:33:32.849463 [6182907904] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     9
+
+2026-04-06 14:33:32.850369 [6191345664] >> Error entry
+	[Handle: 33068441600	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Mon Apr  6 14:33:32 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nixxi.cpp
+LINE        3071
+DETAIL      NiPConnect: 172.17.19.18:3300
+SYSTEM CALL connect
+ERRNO       51
+ERRNO TEXT  Network is unreachable
+COUNTER     2
+
+
+**** Log file opened at 2026-04-28 10:44:13.816292 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 44258
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 10:44:13.815463 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:43.828878 [6171963392] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6171963392] ------------------ C-STACK ----------------------
+[Thr 6171963392] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:45.573156 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:48.910253 [6155087872] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6155087872] ------------------ C-STACK ----------------------
+[Thr 6155087872] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:49.416569 [6163525632] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6163525632] ------------------ C-STACK ----------------------
+[Thr 6163525632] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:50.656694 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:53.036565 [6171963392] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6171963392] ------------------ C-STACK ----------------------
+[Thr 6171963392] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:56.197148 [6171963392] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6171963392] ------------------ C-STACK ----------------------
+[Thr 6171963392] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:56.709614 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+2026-04-28 10:44:57.224561 [6155087872] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6155087872] ------------------ C-STACK ----------------------
+[Thr 6155087872] ------------------ c-stack end ------------------
+
+2026-04-28 10:45:04.163163 [6171963392] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6171963392] ------------------ C-STACK ----------------------
+[Thr 6171963392] ------------------ c-stack end ------------------
+
+2026-04-28 10:45:04.669506 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+2026-04-28 10:45:05.191206 [6171963392] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6171963392] ------------------ C-STACK ----------------------
+[Thr 6171963392] ------------------ c-stack end ------------------
+
+2026-04-28 10:45:05.807374 [6180401152] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6180401152] ------------------ C-STACK ----------------------
+[Thr 6180401152] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-28 11:46:01.903529 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 49458
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 192.168.3.1
+IPv6 address              : fe80::3438:d1ff:fea9:9940
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 11:46:01.902030 [6140882944] >> Error entry
+	[Handle: 40217198592	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       partner '172.17.19.18:3300' not reached
+TIME        Tue Apr 28 11:46:01 2026
+RELEASE     754
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -10
+MODULE      /bas/754_REL/src/base/ni/nibuf.cpp
+LINE        4634
+DETAIL      NiBufIConnect: connection pending after 60000ms
+SYSTEM CALL connect
+ERRNO       36
+ERRNO TEXT  Operation now in progress
+COUNTER     2
+
+
+**** Log file opened at 2026-04-28 11:51:30.984918 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 61600
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 172.25.11.144
+IPv6 address              : fe80::1095:1902:ad:99e4
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 11:51:30.983592 [6168195072] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6168195072] ------------------ C-STACK ----------------------
+[Thr 6168195072] ------------------ c-stack end ------------------
+
+2026-04-28 11:51:59.939884 [6142881792] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6142881792] ------------------ C-STACK ----------------------
+[Thr 6142881792] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:36.213208 [6159757312] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6159757312] ------------------ C-STACK ----------------------
+[Thr 6159757312] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:37.276199 [6142881792] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6142881792] ------------------ C-STACK ----------------------
+[Thr 6142881792] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:38.531146 [6151319552] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6151319552] ------------------ C-STACK ----------------------
+[Thr 6151319552] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:45.959150 [6142881792] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6142881792] ------------------ C-STACK ----------------------
+[Thr 6142881792] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:47.118565 [6168195072] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6168195072] ------------------ C-STACK ----------------------
+[Thr 6168195072] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:54.392916 [6159757312] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6159757312] ------------------ C-STACK ----------------------
+[Thr 6159757312] ------------------ c-stack end ------------------
+
+2026-04-28 11:52:58.080660 [6151319552] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6151319552] ------------------ C-STACK ----------------------
+[Thr 6151319552] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-28 12:06:56.654927 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 62754
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 172.25.11.144
+IPv6 address              : fe80::1095:1902:ad:99e4
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 12:06:56.653347 [6187364352] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6187364352] ------------------ C-STACK ----------------------
+[Thr 6187364352] ------------------ c-stack end ------------------
+
+2026-04-28 12:06:57.978196 [6195802112] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6195802112] ------------------ C-STACK ----------------------
+[Thr 6195802112] ------------------ c-stack end ------------------
+
+2026-04-28 12:06:59.012700 [6212677632] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6212677632] ------------------ C-STACK ----------------------
+[Thr 6212677632] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:04.323078 [6187364352] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6187364352] ------------------ C-STACK ----------------------
+[Thr 6187364352] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:04.841171 [6204239872] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6204239872] ------------------ C-STACK ----------------------
+[Thr 6204239872] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:06.420979 [6204239872] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6204239872] ------------------ C-STACK ----------------------
+[Thr 6204239872] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:06.929701 [6195802112] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6195802112] ------------------ C-STACK ----------------------
+[Thr 6195802112] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:07.495935 [6212677632] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6212677632] ------------------ C-STACK ----------------------
+[Thr 6212677632] ------------------ c-stack end ------------------
+
+2026-04-28 12:07:35.869992 [6195802112] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6195802112] ------------------ C-STACK ----------------------
+[Thr 6195802112] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-28 12:37:55.501996 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 65119
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 12:37:55.500710 [6173241344] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6173241344] ------------------ C-STACK ----------------------
+[Thr 6173241344] ------------------ c-stack end ------------------
+
+2026-04-28 12:37:56.007811 [6198554624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6198554624] ------------------ C-STACK ----------------------
+[Thr 6198554624] ------------------ c-stack end ------------------
+
+2026-04-28 12:37:58.539720 [6190116864] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6190116864] ------------------ C-STACK ----------------------
+[Thr 6190116864] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:04.282846 [6190116864] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6190116864] ------------------ C-STACK ----------------------
+[Thr 6190116864] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:04.788246 [6173241344] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6173241344] ------------------ C-STACK ----------------------
+[Thr 6173241344] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:05.907844 [6190116864] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6190116864] ------------------ C-STACK ----------------------
+[Thr 6190116864] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:07.449966 [6190116864] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6190116864] ------------------ C-STACK ----------------------
+[Thr 6190116864] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:07.970058 [6198554624] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6198554624] ------------------ C-STACK ----------------------
+[Thr 6198554624] ------------------ c-stack end ------------------
+
+2026-04-28 12:38:08.484260 [6181679104] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6181679104] ------------------ C-STACK ----------------------
+[Thr 6181679104] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-28 12:49:57.173139 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 65691
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 12:49:57.171461 [6145503232] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6145503232] ------------------ C-STACK ----------------------
+[Thr 6145503232] ------------------ c-stack end ------------------
+
+
+**** Log file opened at 2026-04-28 13:06:00.829735 UTC+05:30 (UTC), Encoding UTF-8
+NW RFC Library: SDK variant, Release 750 Patch Level 18
+Compilation date          : Dec  2 2025 15:53:22
+CPIC library              : 754.2025.08.18 version 3
+NI library                : 40
+Kernel Release            : 754 Patch Level 627
+Current working directory : /Users/mugeshbabu/ktern/apr6/sap-rfc
+Program                   : node
+Process ID                : 69460
+User                      : mugeshbabu
+Hardware                  : Apple Macintosh with Mac OS X (Darwin) Apple Silicon arm64 arm64
+Operating_system          : Darwin 25.4.0
+Hostname                  : Mugeshbabus-Laptop.local
+IP address                : 127.0.0.1
+IPv6 address              : ::1
+NI IPv6 status            : inactive
+Global trace level        : 0 : None
+
+2026-04-28 13:06:00.829180 [6200340480] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200340480] ------------------ C-STACK ----------------------
+[Thr 6200340480] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:04.025242 [6175027200] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6175027200] ------------------ C-STACK ----------------------
+[Thr 6175027200] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:04.521869 [6183464960] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6183464960] ------------------ C-STACK ----------------------
+[Thr 6183464960] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:08.026152 [6175027200] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6175027200] ------------------ C-STACK ----------------------
+[Thr 6175027200] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:08.524600 [6183464960] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6183464960] ------------------ C-STACK ----------------------
+[Thr 6183464960] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:09.020686 [6175027200] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6175027200] ------------------ C-STACK ----------------------
+[Thr 6175027200] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:09.512991 [6191902720] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6191902720] ------------------ C-STACK ----------------------
+[Thr 6191902720] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:10.525264 [6200340480] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6200340480] ------------------ C-STACK ----------------------
+[Thr 6200340480] ------------------ c-stack end ------------------
+
+2026-04-28 13:06:12.703582 [6183464960] >> Info entry
+	throwRfcErrorMsg called at:
+[Thr 6183464960] ------------------ C-STACK ----------------------
+[Thr 6183464960] ------------------ c-stack end ------------------
+
