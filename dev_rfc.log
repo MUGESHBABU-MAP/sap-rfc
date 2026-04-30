@@ -1417,3 +1417,69 @@ Global trace level        : 0 : None
 [Thr 6183464960] ------------------ C-STACK ----------------------
 [Thr 6183464960] ------------------ c-stack end ------------------
 
+
+**** Log file opened at 2026-04-30 15:21:23.458077 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: Kernel variant, Release 750 Patch Level 11
+Compilation date          : Jan 25 2023 01:21:13
+CPIC library              : 753.2022.12.23 version 3
+NI library                : 40
+Kernel Release            : 753 Patch Level 1116
+Current working directory : C:\dotBabu\ktern\mar6\sap-rfc
+Program                   : node
+Process ID                : 39652
+User                      : amugeshbabu
+Hardware                  : PC with Windows NT 12x AMD64 Level 6 (Mod 186 Step 3)
+Operating_system          : Windows NT 10.0
+Hostname                  : KAARLP-2564
+IP address                : 172.25.22.212
+IPv6 address              : fe80::b94c:2323:a661:da9c
+Global trace level        : 0
+
+2026-04-30 15:21:23.457417 [39388] >> Error entry
+	[Handle: 2359694950112	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'undefined' unknown
+TIME        Thu Apr 30 15:21:23 2026
+RELEASE     753
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/753_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
+
+**** Log file opened at 2026-04-30 15:22:32.758926 UTC+05:30 (India Standard Time), Encoding UTF-8
+NW RFC Library: Kernel variant, Release 750 Patch Level 11
+Compilation date          : Jan 25 2023 01:21:13
+CPIC library              : 753.2022.12.23 version 3
+NI library                : 40
+Kernel Release            : 753 Patch Level 1116
+Current working directory : C:\dotBabu\ktern\mar6\sap-rfc
+Program                   : node
+Process ID                : 38720
+User                      : amugeshbabu
+Hardware                  : PC with Windows NT 12x AMD64 Level 6 (Mod 186 Step 3)
+Operating_system          : Windows NT 10.0
+Hostname                  : KAARLP-2564
+IP address                : 172.25.22.212
+IPv6 address              : 
+Global trace level        : 0
+
+2026-04-30 15:22:32.757866 [35404] >> Error entry
+	[Handle: 2217134028464	ConvID: 	Target: 	SysID: 	SysNr: 	User: 	Codepage: 4103]
+	RfcCommunicationException: Return Value: 20, Code: RFC_COMMUNICATION_FAILURE, Message: 
+LOCATION    CPIC (TCP/IP) on local host with Unicode
+ERROR       hostname 'undefined' unknown
+TIME        Thu Apr 30 15:22:32 2026
+RELEASE     753
+COMPONENT   NI (network interface)
+VERSION     40
+RC          -2
+MODULE      D:/depot/bas/753_REL/src/base/ni/nixxhl.cpp
+LINE        198
+DETAIL      NiHLGetNodeAddr: hostname cached as unknown
+COUNTER     3
+
